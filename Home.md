@@ -21,6 +21,8 @@ SerialPort port = new SerialPort ("/dev/tty.usbmodem621", 115200);
 Flash your arduino with FirmataStandard ( 2.3.6+ )
 
 ```
+using Psimax.IO.Ports;
+...
 Firmata port = new Firmata ("/dev/tty.usbmodem621", 57600, true, 3000);
 port.pinMode (13, Firmata.OUTPUT);
 port.pinMode (8, Firmata.INPUT);
